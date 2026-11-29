@@ -7,7 +7,7 @@ Open for internships & full time roles.
 Reach me: tejaspathak2005@gmail.com
 
 ## About Me  
-- Currently learning full stack web development and exploring AI/ML.    
+- Full stack web developer interested in applied ai and web3.    
 - Love solving problems, participating in hackathons, and collaborating on projects.  
 
 ## Tech Stack  
